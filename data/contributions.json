@@ -1,6 +1,6 @@
 {
   "username": "arghyajit18",
-  "fetched_at": "2026-12-15T01:37:49.736307Z",
+  "fetched_at": "2026-12-16T02:18:22.746558Z",
   "days": [
     {
       "date": "2025-12-14",
@@ -1835,6 +1835,11 @@
     {
       "date": "2026-12-15",
       "count": 0,
+      "level": 2
+    },
+    {
+      "date": "2026-12-16",
+      "count": 0,
       "level": 0
     }
   ],
@@ -1843,7 +1848,7 @@
     "current_streak": 0,
     "longest_streak": 0,
     "best_day": {
-      "date": "2025-12-15",
+      "date": "2025-12-16",
       "count": 0,
       "level": 0
     },
